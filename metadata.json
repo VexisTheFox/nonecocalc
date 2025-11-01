@@ -1,0 +1,5 @@
+{
+  "name": "Non-Eco Calc",
+  "description": "A basic calculator that uses an AI for every calculation and playfully estimates the water consumed in the process.",
+  "requestFramePermissions": []
+}
